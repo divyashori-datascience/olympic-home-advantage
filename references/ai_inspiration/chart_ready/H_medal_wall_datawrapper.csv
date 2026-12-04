@@ -1,0 +1,49 @@
+label,x,y,boost,boost_label,status,season,city,country,year,share_before_pct,share_home_pct
+Mexico City ’68,1,6,8.14,8.1×,Better at home,Summer,Mexico City,Mexico,1968,0.21,1.71
+London ’08,2,6,7.26,7.3×,Better at home,Summer,London,Great Britain,1908,6.16,44.72
+Stockholm ’12,3,6,5.4,5.4×,Better at home,Summer,Stockholm,Sweden,1912,3.88,20.97
+St. Louis ’04,4,6,4.88,4.9×,Better at home,Summer,St. Louis,United States,1904,16.89,82.44
+Barcelona ’92,5,6,4.22,4.2×,Better at home,Summer,Barcelona,Spain,1992,0.64,2.7
+Antwerp ’20,6,6,3.72,3.7×,Better at home,Summer,Antwerp,Belgium,1920,2.21,8.22
+St. Moritz ’48,7,6,3.56,3.6×,St. Moritz 1948 (Switzerland),Winter,St. Moritz,Switzerland,1948,4.13,14.71
+Los Angeles ’84,8,6,3.3,3.3×,Better at home,Summer,Los Angeles,United States,1984,7.66,25.29
+Garmisch ’36,1,5,3.27,3.3×,Better at home,Winter,Garmisch-Partenkirchen,Germany,1936,3.6,11.76
+Seoul ’88,2,5,3.24,3.2×,Better at home,Summer,Seoul,South Korea,1988,1.38,4.47
+Berlin ’36,3,5,2.96,3.0×,Better at home,Summer,Berlin,Germany,1936,7.68,22.7
+Melbourne ’56,4,5,2.76,2.8×,Better at home,Summer,Melbourne,Australia,1956,2.81,7.76
+Munich ’72,5,5,2.71,2.7×,Better at home,Summer,Munich,West Germany (FRG),1972,2.46,6.67
+Albertville ’92,6,5,2.63,2.6×,Better at home,Winter,Albertville,France,1992,2.0,5.26
+Lake Placid ’32,7,5,2.51,2.5×,Better at home,Winter,Lake Placid,United States,1932,11.4,28.57
+Amsterdam ’28,8,5,2.27,2.3×,Better at home,Summer,Amsterdam,Netherlands,1928,2.58,5.86
+Salt Lake ’02,1,4,2.16,2.2×,Better at home,Winter,Salt Lake City,United States,2002,6.72,14.53
+Montreal ’76,2,4,2.01,2.0×,Better at home,Summer,Montreal,Canada,1976,0.89,1.79
+Cortina ’56,3,4,1.87,1.9×,Better at home,Winter,Cortina d'Ampezzo,Italy,1956,2.23,4.17
+Lillehammer ’94,4,4,1.86,1.9×,Better at home,Winter,Lillehammer,Norway,1994,7.66,14.21
+Moscow ’80,5,4,1.68,1.7×,Better at home,Summer,Moscow,Soviet Union,1980,18.44,30.9
+Rome ’60,6,4,1.63,1.6×,Better at home,Summer,Rome,Italy,1960,4.79,7.81
+Grenoble ’68,7,4,1.63,1.6×,Better at home,Winter,Grenoble,France,1968,5.22,8.49
+Beijing ’08,8,4,1.6,1.6×,Better at home,Summer,Beijing,China,2008,6.53,10.45
+London ’12,1,3,1.59,1.6×,Better at home,Summer,London,Great Britain,2012,4.28,6.79
+Sydney ’00,2,3,1.53,1.5×,Better at home,Summer,Sydney,Australia,2000,4.1,6.26
+Beijing ’22,3,3,1.53,1.5×,Better at home,Winter,Beijing,China,2022,3.0,4.59
+Athens ’04,4,3,1.48,1.5×,Better at home,Summer,Athens,Greece,2004,1.17,1.73
+Paris ’24,5,3,1.45,1.4×,Better at home,Summer,Paris,France,1924,6.94,10.05
+Nagano ’98,6,3,1.43,1.4×,Better at home,Winter,Nagano,Japan,1998,3.41,4.88
+Tokyo ’64,7,3,1.42,1.4×,Better at home,Summer,Tokyo,Japan,1964,4.06,5.75
+Calgary ’88,8,3,1.4,1.4×,Better at home,Winter,Calgary,Canada,1988,2.58,3.62
+London ’48,1,2,1.38,1.4×,Better at home,Summer,London,Great Britain,1948,4.06,5.6
+Los Angeles ’32,2,2,1.37,1.4×,Better at home,Summer,Los Angeles,United States,1932,21.74,29.77
+Sochi ’14,3,2,1.36,1.4×,Better at home,Winter,Sochi,Russia (incl. ROC/OAR),2014,7.27,9.9
+PyeongChang ’18,4,2,1.36,1.4×,Better at home,Winter,PyeongChang,South Korea,2018,4.08,5.54
+Tokyo ’20,5,2,1.31,1.3×,Better at home,Summer,Tokyo,Japan,2020,4.09,5.37
+Lake Placid ’80,6,2,1.25,1.2×,Better at home,Winter,Lake Placid,United States,1980,8.32,10.43
+Vancouver ’10,7,2,1.2,1.2×,Better at home,Winter,Vancouver,Canada,2010,8.39,10.08
+Rio ’16,8,2,1.1,1.1×,Better at home,Summer,Rio,Brazil,2016,1.78,1.95
+Oslo ’52,1,1,1.08,1.1×,Better at home,Winter,Oslo,Norway,1952,22.06,23.88
+Innsbruck ’64,2,1,1.02,1.0×,Better at home,Winter,Innsbruck,Austria,1964,11.34,11.54
+Squaw Valley ’60,3,1,0.94,0.94×,Worse at home,Winter,Squaw Valley,United States,1960,13.07,12.35
+Atlanta ’96,4,1,0.92,0.92×,Worse at home,Summer,Atlanta,United States,1996,13.0,12.0
+Helsinki ’52,5,1,0.89,0.89×,Worse at home,Summer,Helsinki,Finland,1952,5.0,4.47
+Turin ’06,6,1,0.84,0.84×,Worse at home,Winter,Turin,Italy,2006,5.22,4.37
+Innsbruck ’76,7,1,0.71,0.71×,Worse at home,Winter,Innsbruck,Austria,1976,7.57,5.41
+Switzerland ’38?,8,1,1.6,1.6× (typical),Switzerland 2038?,Winter,?,Switzerland,2038,,

@@ -1,0 +1,50 @@
+label,game_season,Boost (x),Change (pct points),Boycott year
+Mexico 1968 (Mexico City),Summer,8.14,1.5,False
+Great Britain 1908 (London),Summer,7.26,38.56,False
+Sweden 1912 (Stockholm),Summer,5.4,17.09,False
+United States 1904 (St. Louis),Summer,4.88,65.55,False
+Spain 1992 (Barcelona),Summer,4.22,2.06,False
+Belgium 1920 (Antwerp),Summer,3.72,6.01,False
+Switzerland 1948 (St. Moritz),Winter,3.56,10.58,False
+United States 1984 (Los Angeles),Summer,3.3,17.63,True
+Germany 1936 (Garmisch-Partenkirchen),Winter,3.27,8.16,False
+South Korea 1988 (Seoul),Summer,3.24,3.09,False
+Germany 1936 (Berlin),Summer,2.96,15.02,False
+Australia 1956 (Melbourne),Summer,2.76,4.95,False
+West Germany (FRG) 1972 (Munich),Summer,2.71,4.21,False
+France 1992 (Albertville),Winter,2.63,3.26,False
+United States 1932 (Lake Placid),Winter,2.51,17.17,False
+Netherlands 1928 (Amsterdam),Summer,2.27,3.28,False
+United States 2002 (Salt Lake City),Winter,2.16,7.81,False
+Canada 1976 (Montreal),Summer,2.01,0.9,True
+Italy 1956 (Cortina d'Ampezzo),Winter,1.87,1.94,False
+Norway 1994 (Lillehammer),Winter,1.86,6.55,False
+Soviet Union 1980 (Moscow),Summer,1.68,12.46,True
+France 1968 (Grenoble),Winter,1.63,3.27,False
+Italy 1960 (Rome),Summer,1.63,3.02,False
+China 2008 (Beijing),Summer,1.6,3.92,False
+Great Britain 2012 (London),Summer,1.59,2.51,False
+Australia 2000 (Sydney),Summer,1.53,2.16,False
+China 2022 (Beijing),Winter,1.53,1.59,False
+Greece 2004 (Athens),Summer,1.48,0.56,False
+France 1924 (Paris),Summer,1.45,3.11,False
+Japan 1998 (Nagano),Winter,1.43,1.47,False
+Japan 1964 (Tokyo),Summer,1.42,1.69,False
+Canada 1988 (Calgary),Winter,1.4,1.04,False
+Great Britain 1948 (London),Summer,1.38,1.54,False
+United States 1932 (Los Angeles),Summer,1.37,8.03,False
+Russia (incl. ROC/OAR) 2014 (Sochi),Winter,1.36,2.63,False
+South Korea 2018 (PyeongChang),Winter,1.36,1.46,False
+Japan 2020 (Tokyo),Summer,1.31,1.28,False
+United States 1980 (Lake Placid),Winter,1.25,2.11,False
+Canada 2010 (Vancouver),Winter,1.2,1.69,False
+Brazil 2016 (Rio),Summer,1.1,0.17,False
+Norway 1952 (Oslo),Winter,1.08,1.82,False
+Austria 1964 (Innsbruck),Winter,1.02,0.2,False
+United States 1960 (Squaw Valley),Winter,0.94,-0.72,False
+United States 1996 (Atlanta),Summer,0.92,-1.0,False
+Finland 1952 (Helsinki),Summer,0.89,-0.53,False
+Italy 2006 (Turin),Winter,0.84,-0.85,False
+Austria 1976 (Innsbruck),Winter,0.71,-2.16,False
+Japan 1972 (Sapporo),Winter,,2.86,False
+Yugoslavia 1984 (Sarajevo),Winter,,0.85,False

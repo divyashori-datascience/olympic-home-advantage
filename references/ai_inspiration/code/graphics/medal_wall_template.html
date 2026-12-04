@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The home bonus</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#C8322B}a:hover{color:#7A1A14}
+</style>
+</helmet>
+<div style="width:1080px;height:1350px;box-sizing:border-box;padding:40px 56px 30px;background:#FAF8F3;color:#161616;font-family:Inter,sans-serif;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;justify-content:space-between;border-bottom:2px solid #161616;padding-bottom:10px;font-size:13px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700"><span>Olympics · Data</span><span style="color:#C8322B">The home bonus</span></div>
+<h1 style="margin:0;font-family:Fraunces,serif;font-weight:900;font-size:66px;line-height:0.98;letter-spacing:-0.02em">42 of 47 Olympic hosts struck gold at home</h1>
+<p style="margin:0;font-family:Fraunces,serif;font-size:20px;line-height:1.35;color:#333;max-width:940px">Each medal is one host nation. The bigger the medal, the more its share of all Olympic medals grew at home, compared with its two previous Games. Five went home with grey.</p>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:22px;font-size:12.5px;color:#333">%LEGEND%
+<div style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:14px;background:#C8322B"></span>Summer ribbon</div>
+<div style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:14px;background:#5B8DB8"></span>Winter ribbon</div></div>
+<div style="display:grid;grid-template-columns:repeat(8, minmax(0, 1fr));row-gap:4px;column-gap:4px;border-top:1px solid #161616;padding-top:8px">
+%GRID%
+</div>
+<div style="display:flex;gap:24px;align-items:flex-start;border-top:2px solid #161616;padding-top:10px;margin-top:auto">
+<div style="font-size:14px;line-height:1.45;flex:1"><b style="color:#C8322B">Switzerland has done this before.</b> At St. Moritz 1948 (outlined) the Swiss won 3.6× their usual share. The typical bonus (1.6×) on Beijing 2022’s 14 medals would mean about 22 at a 2038 home Games.</div>
+<div style="font-size:11px;line-height:1.45;color:#555;flex:1">Medal share = a country’s medals ÷ all medals at those Games. Baseline = average of the two previous Games of the same season; 47 hosts have both. Team events counted once. Data: Kaggle, “Olympic Summer &amp; Winter Games, 1896–2022” (piterfm). Graphic: Divya, HSLU DVN HS26 · AI-assisted draft.</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
